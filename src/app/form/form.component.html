@@ -1,0 +1,5 @@
+<div class="space-top-large">
+  <input type="text" [formField]="userForm.name" />
+  <button (click)="setName('Bob')">Set Name to Bob</button>
+  <p>Current name: {{ userModel().name }}</p>
+</div>

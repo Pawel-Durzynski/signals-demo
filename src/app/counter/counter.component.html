@@ -1,0 +1,30 @@
+<div class="space-bottom-medium space-top-large">
+  Traditionally in Angular, state is managed with class properties, RxJS, and change detection.
+  Signals give us a simpler, synchronous reactive model.
+</div>
+
+<div>
+  <button (click)="increment()">+</button>
+
+  <p>Count: {{ count() }}</p>
+  <p>Doubled: {{ doubled() }}</p>
+  @if (isEven()) {
+    <p>Even number 🎯</p>
+  }
+</div>
+
+<div class="space-bottom-medium space-top-large">
+  <ul>
+    <li><strong>signal()</strong> → holds state</li>
+    <li><strong>count()</strong> → reads the value</li>
+    <li><strong>update()</strong> → safely changes it</li>
+    <li><strong>computed()</strong> → derived state</li>
+    <li><strong>effect()</strong> → reacts to changes</li>
+  </ul>
+</div>
+
+<div class="space-bottom-medium">
+  Signals track dependencies automatically. If doubled uses count, Angular knows it. No
+  subscriptions. No manual cleanup.
+</div>
+<div>Angular re-renders only what depends on the signal. No zone.js magic guessing</div>
